@@ -1,15 +1,11 @@
 # File Renamer Wiki
 
-***
-
 ## Portable Installation - Linux & Windows 
 1. No root or admin permission required
 1. Download the latest [release](https://github.com/flossapps/file-renamer/releases/) for your operating system
 1. Unzip file and change into folder
 1. Double click `file-renamer` and execute
 1. Tested with [Fedora KDE Plasma Desktop](https://fedoraproject.org/spins/kde), [Ubuntu Desktop](https://ubuntu.com/desktop) & [Windows 11](https://www.microsoft.com/en-us/windows/get-windows-11)
-
-***
 
 ## Pip Installation - Cross Platform
 
